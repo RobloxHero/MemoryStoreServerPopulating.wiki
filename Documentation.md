@@ -1,4 +1,4 @@
 * [How to Install](Install)
-* Properties
-* Methods
-* Code Examples
+* [Properties](Properties)
+* [Methods](Methods)
+* [Code Examples](Examples)
